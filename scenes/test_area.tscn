@@ -6,3 +6,6 @@
 
 [node name="CharacterBody2D" parent="." unique_id=877166622 instance=ExtResource("1_yldxj")]
 position = Vector2(219, 143)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1800714102]
+zoom = Vector2(3, 3)
