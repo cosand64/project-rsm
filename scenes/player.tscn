@@ -181,7 +181,8 @@ script = ExtResource("1_g2els")
 shape = SubResource("CircleShape2D_1ahtw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2037109830]
+position = Vector2(0, -15)
 sprite_frames = SubResource("SpriteFrames_1ahtw")
-animation = &"idleU"
+animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.87216645
+frame_progress = 0.60833097
